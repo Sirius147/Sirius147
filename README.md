@@ -59,7 +59,7 @@ Here are some ideas to get you started:
 
 🟦 **주요 기술** <br>
 
-* msa와 kafka & Zipkin, prometheus 활용 분산시스템 관리 및 추적 <br>
+* msa와 kafka & Zipkin 활용 분산시스템 관리 및 추적 <br>
 
 * OAuth2&JWT를 통한 인증 시스템 <br>
  
